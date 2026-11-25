@@ -66,3 +66,5 @@ def test_invalid_weight_type_raises_type_error(weight_grams):
     # Act & Assert
     with pytest.raises(TypeError):
         delivery_fee(weight_grams)
+
+# CA1 rehearsal
