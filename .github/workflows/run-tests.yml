@@ -22,7 +22,7 @@ on:
 # (C) If a newer run starts on the same branch or pull request,
 #     cancel the older run that is still in progress
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{  }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
