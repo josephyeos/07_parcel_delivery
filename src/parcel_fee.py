@@ -4,7 +4,7 @@ def delivery_fee(weight_grams):
         raise TypeError("invalid argument type")
 
     if not 1 <= weight_grams <= 20000:
-        raise ValueError("argument outside permitted range")
+        raise ValueError("argument outside permitted ")
 
     if weight_grams < 1000:
         return 500
